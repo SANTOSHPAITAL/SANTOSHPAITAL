@@ -1,43 +1,42 @@
-## Hi there 👋
 <div align="center">
-  <!-- Typing SVG Banner -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=800&height=60&lines=SYSTEM.INIT(%22PSYCOTYPE_AI%22);NEURAL_NETWORK_ARCHITECT;DEEP_LEARNING_%26_FASTAPI_ENGINEER;GPU_ACCELERATED_COMPUTING" alt="Typing SVG" />
+  <!-- Typing SVG Banner with increased width to prevent clipping -->
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=800&height=50&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00F0FF,100:7000FF&height=200&section=header&text=SANTOSH%20KUMAR%20PAITAL&fontSize=42&fontColor=fff&animation=twinkling&desc=PSYCOTYPE%20NEURAL%20CORE&descSize=18&descAlign=50&descAlignY=70" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,12,30&height=200&section=header&text=Santosh%20Kumar%20Paital&fontSize=50&fontColor=fff&animation=twinkling" width="100%"/>
 </p>
 
----
-
-### 🧠 Neural Matrix & Cyberpunk Interface
+<h3 align="center">⚡ Neural Core & Tech Stack</h3>
 
 <p align="center">
-  <!-- Animated AI Matrix Coding Gif -->
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Matrix Neural Terminal" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,cpp,java,js,git,docker,linux&theme=dark" alt="Tech Stack" />
 </p>
 
-```python
-class PsycotypeAI:
-    def __init__(self):
-        self.developer = "Santosh Kumar Paital"
-        self.architecture = ["PyTorch", "FastAPI", "CUDA", "TensorFlow"]
-        self.status = "Training Neural Models..."
+<h3 align="center">📊 GitHub Analytics</h3>
 
-    def execute_logic(self):
-        return "Transforming Complex Data into Intelligence ⚡"
+<div align="center">
+  <!-- GitHub Stats Card -->
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SANTOSHPAITAL&show_icons=true&theme=cyberpunk&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00F0FF&text_color=8B949E" alt="GitHub Stats" />
+  
+  <!-- Top Languages Card -->
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SANTOSHPAITAL&layout=compact&theme=cyberpunk&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=8B949E" alt="Top Languages" />
+</div>
 
-<!--
-**SANTOSHPAITAL/SANTOSHPAITAL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+<div align="center">
+  <!-- Reliable Streak Stats Card -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SANTOSHPAITAL&theme=cyberpunk&hide_border=true&background=0D1117&sidebars=00F0FF&ring=00F0FF&fire=00F0FF&currStreakNum=00F0FF" alt="GitHub Streak" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="center">🤖 Featured Projects</h3>
+
+<div align="center">
+  <a href="https://github.com/SANTOSHPAITAL/researchforge">
+    <img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=SANTOSHPAITAL&repo=researchforge&theme=cyberpunk&bg_color=0D1117&border_color=00F0FF" alt="researchforge" />
+  </a>
+  <a href="https://github.com/SANTOSHPAITAL/smart-expense-tracker">
+    <img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=SANTOSHPAITAL&repo=smart-expense-tracker&theme=cyberpunk&bg_color=0D1117&border_color=00F0FF" alt="smart-expense-tracker" />
+  </a>
+</div>
