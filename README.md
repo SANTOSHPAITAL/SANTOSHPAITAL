@@ -1,20 +1,21 @@
 <div align="center">
 
+  <!-- Left: Hello GIF | Center: Typing Text | Right: Octodex GIF -->
   <table border="0" align="center">
     <tr valign="middle">
       <td align="left">
-        <!-- SVG Text with Dark Background & Glowing Cyberpunk Border -->
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F0FF&background=0D1117&stroke=00F0FF&strokeWidth=1&center=false&vCenter=true&width=480&height=65&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" />
+        <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="130" alt="Animated Hello">
+      </td>
+      <td align="center">
+        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F0FF&background=0D1117&stroke=00F0FF&strokeWidth=1&center=true&vCenter=true&width=400&height=60&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" />
       </td>
       <td align="right">
-        <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="160" alt="NUX Octodex">
+        <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="130" alt="NUX Octodex">
       </td>
     </tr>
   </table>
 
-</div>
-
-<div align="center">
+ <!-- <div align="center">
 
   <!-- Animated Octodex Banner GIF -->
 <!--  <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="250" alt="NUX_Octodex"> -->
@@ -25,7 +26,7 @@
   <!-- Capsule Header -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,12,30&height=200&section=header&text=Santosh%20Kumar%20Paital&fontSize=50&fontColor=fff&animation=twinkling" width="100%"/>
 
-  <!-- Catchy & Welcoming Profile Message -->
+ <!-- Catchy & Welcoming Profile Message -->
   <h3>✨ Thanks for stopping by my digital corner! ✨</h3>
   <p>
     I’m passionate about crafting intelligent systems, scaling robust architectures, and turning complex ideas into reality.<br>
