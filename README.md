@@ -1,10 +1,26 @@
 <div align="center">
 
+  <table border="0" align="center">
+    <tr valign="middle">
+      <td align="left">
+        <!-- SVG Text with Dark Background & Glowing Cyberpunk Border -->
+        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F0FF&background=0D1117&stroke=00F0FF&strokeWidth=1&center=false&vCenter=true&width=480&height=65&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" />
+      </td>
+      <td align="right">
+        <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="160" alt="NUX Octodex">
+      </td>
+    </tr>
+  </table>
+
+</div>
+
+<div align="center">
+
   <!-- Animated Octodex Banner GIF -->
-  <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="250" alt="NUX_Octodex">
+<!--  <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="250" alt="NUX_Octodex"> -->
 
   <!-- Typing SVG Banner -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=800&height=50&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" />
+<!--  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=800&height=50&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" /> -->
 
   <!-- Capsule Header -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,12,30&height=200&section=header&text=Santosh%20Kumar%20Paital&fontSize=50&fontColor=fff&animation=twinkling" width="100%"/>
