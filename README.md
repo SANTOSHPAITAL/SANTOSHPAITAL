@@ -4,13 +4,15 @@
   <table border="0" align="center">
     <tr valign="middle">
       <td align="left">
-        <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="130" alt="Animated Hello">
+        <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="150" alt="Animated Hello">
       </td>
       <td align="center">
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F0FF&background=0D1117&stroke=00F0FF&strokeWidth=1&center=true&vCenter=true&width=400&height=60&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" />
+          <!-- Capsule Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,12,30&height=100&section=header&text=Santosh%20Kumar%20Paital&fontSize=50&fontColor=fff&animation=twinkling" width="100%"/>
+        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F0FF&background=0D1117&stroke=00F0FF&strokeWidth=1&center=true&vCenter=true&width=500&height=20&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" />
       </td>
       <td align="right">
-        <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="130" alt="NUX Octodex">
+        <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="150" alt="NUX Octodex">
       </td>
     </tr>
   </table>
@@ -23,9 +25,25 @@
   <!-- Typing SVG Banner -->
 <!--  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=800&height=50&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" /> -->
 
-  <!-- Capsule Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,12,30&height=200&section=header&text=Santosh%20Kumar%20Paital&fontSize=50&fontColor=fff&animation=twinkling" width="100%"/>
 
+
+
+  <!-- Animated Line Divider GIF -->
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500" alt="Divider Animation">
+
+</div>
+
+<h3 align="center">⚡ Neural Core & Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,cpp,java,js,git,docker,linux&theme=dark" alt="Tech Stack" />
+</p>
+
+<h3 align="center">📊 GitHub Analytics</h3>
+
+<div align="center">
+
+  
  <!-- Catchy & Welcoming Profile Message -->
   <h3>✨ Thanks for stopping by my digital corner! ✨</h3>
   <p>
@@ -42,21 +60,6 @@
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
   </p>
-
-  <!-- Animated Line Divider GIF -->
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500" alt="Divider Animation">
-
-</div>
-
-<h3 align="center">⚡ Neural Core & Tech Stack</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,cpp,java,js,git,docker,linux&theme=dark" alt="Tech Stack" />
-</p>
-
-<h3 align="center">📊 GitHub Analytics</h3>
-
-<div align="center">
   <!-- GitHub Stats Card -->
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=SANTOSHPAITAL&show_icons=true&theme=cyberpunk&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00F0FF&text_color=8B949E" alt="GitHub Stats" />
   
