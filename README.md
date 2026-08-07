@@ -26,6 +26,11 @@
 <!--  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=800&height=50&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" /> -->
 
 
+<h3 align="center">⚡ Neural Core & Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,cpp,java,js,git,docker,linux&theme=dark" alt="Tech Stack" />
+</p>
 
 
   <!-- Animated Line Divider GIF -->
@@ -33,11 +38,6 @@
 
 </div>
 
-<h3 align="center">⚡ Neural Core & Tech Stack</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,cpp,java,js,git,docker,linux&theme=dark" alt="Tech Stack" />
-</p>
 
 <div align="center">
 
