@@ -8,7 +8,7 @@
       </td>
       <td align="center">
           <!-- Capsule Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,12,30&height=100&section=header&text=Santosh%20Kumar%20Paital&fontSize=50&fontColor=fff&animation=twinkling" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,12,30&height=180&section=header&text=Santosh%20Kumar%20Paital&fontSize=50&fontColor=fff&animation=twinkling" width="100%"/>
         <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F0FF&background=0D1117&stroke=00F0FF&strokeWidth=1&center=true&vCenter=true&width=500&height=20&lines=Neural+Network+Architect;AI+%26+Machine+Learning+Developer;FastAPI+%26+Python+Engineer" alt="Typing SVG" />
       </td>
       <td align="right">
@@ -39,8 +39,6 @@
   <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,cpp,java,js,git,docker,linux&theme=dark" alt="Tech Stack" />
 </p>
 
-<h3 align="center">📊 GitHub Analytics</h3>
-
 <div align="center">
 
   
@@ -51,6 +49,9 @@
     <b>Let’s connect, innovate, and engineer the future together! 🚀</b>
   </p>
 
+<h3 align="center">📊 GitHub Analytics</h3>
+
+<div align="center">
   <!-- Connect Social Badges -->
   <p align="center">
     <a href="https://www.linkedin.com/in/santosh-kumar-paital-21dataanalyst" target="_blank">
