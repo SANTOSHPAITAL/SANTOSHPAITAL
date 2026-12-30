@@ -17,6 +17,8 @@
     </tr>
   </table>
 
+  <p align="center"><a href="https://santoshpaital.github.io/AIML-Portfolio/"><strong>View my live portfolio</strong></a></p>
+
  <!-- <div align="center">
 
   <!-- Animated Octodex Banner GIF -->
